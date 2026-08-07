@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Currículo - Fúlvio Brigo Pereira</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; color: #333; line-height: 1.5; padding: 40px; background: #fff; }
+        .header { border-bottom: 2px solid #003366; padding-bottom: 15px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end; }
+        .header-left h1 { font-size: 28px; color: #003366; text-transform: uppercase; letter-spacing: 0.5px; }
+        .header-left h2 { font-size: 16px; color: #555; font-weight: 600; margin-top: 2px; }
+        .contact-info { text-align: right; font-size: 12px; color: #444; }
+        .contact-info p { margin-bottom: 2px; }
+        .contact-info a { color: #003366; text-decoration: none; font-weight: 500; }
+        .summary { font-size: 13px; text-align: justify; margin-bottom: 20px; color: #444; }
+        .section-title { font-size: 14px; color: #003366; border-bottom: 1px solid #ddd; padding-bottom: 3px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 15px; }
+        .exp-item { margin-bottom: 15px; page-break-inside: avoid; }
+        .exp-header { display: flex; justify-content: space-between; font-size: 13px; font-weight: bold; color: #222; }
+        .exp-company { color: #003366; }
+        .exp-meta { display: flex; justify-content: space-between; font-size: 12px; color: #666; font-style: italic; margin-bottom: 4px; }
+        .exp-desc { font-size: 12.5px; color: #444; margin-bottom: 4px; }
+        .bullets { margin-left: 18px; font-size: 12px; color: #444; }
+        .bullets li { margin-bottom: 2px; }
+        .tech-tags { font-size: 11px; color: #555; margin-top: 5px; font-weight: 500; }
+        .tech-tags span { background: #f0f4f8; padding: 1px 6px; border-radius: 3px; margin-right: 4px; display: inline-block; margin-bottom: 3px; border: 1px solid #d0e0f0; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .skill-category { margin-bottom: 8px; font-size: 12px; color: #333; }
+        .skill-category strong { color: #003366; display: inline-block; width: 100px; }
+        .edu-item { font-size: 13px; margin-bottom: 5px; }
+        .lang-list { font-size: 12px; }
+        .lang-list span { margin-right: 15px; }
+        @media print {
+            body { padding: 20px; font-size: 12px; }
+            .section-title { margin-top: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-left">
+            <h1>Fúlvio Brigo Pereira</h1>
+            <h2>Senior Software Engineer</h2>
+        </div>
+        <div class="contact-info">
+            <p>São Paulo, Brazil</p>
+            <p>+55 11 98808-8716 | <a href="mailto:fulvio.pereira@hotmail.com">fulvio.pereira@hotmail.com</a></p>
+            <p><a href="https://linkedin.com/in/fulviopereira" target="_blank">linkedin.com/in/fulviopereira</a></p>
+        </div>
+    </div>
+
+    <div class="summary">
+        Senior Software Engineer with 15+ years of experience delivering enterprise software solutions using .NET and Configura CET. Extensive background in banking, insurance, finance, e-commerce, and configurable product platforms. Strong expertise in C#, ASP.NET MVC, Web API, Azure Functions, Domain-Driven Design (DDD), Agile methodologies, and large-scale enterprise applications.
+    </div>
+
+    <div class="section-title">Professional Experience</div>
+
+    <!-- Encodec 1 -->
+    <div class="exp-item">
+        <div class="exp-header">
+            <span>Configura Developer</span>
+            <span class="exp-company">Encodec</span>
+        </div>
+        <div class="exp-meta">
+            <span>Remote</span>
+            <span>2019-12 — Present</span>
+        </div>
+        <p class="exp-desc">Development and maintenance of Configura CET solutions for international furniture manufacturers.</p>
+        <ul class="bullets">
+            <li>Develop Configura CET extensions and implement new features.</li>
+            <li>Maintain enterprise applications and analyze business requirements.</li>
+            <li>Develop configurable product catalogs within Agile teams using Git, Bitbucket, Jira, and Confluence.</li>
+        </ul>
+        <div class="tech-tags">
+            <strong>Tech:</strong> <span>Configura CET</span><span>Git</span><span>Bitbucket</span><span>Jira</span><span>Confluence</span>
+        </div>
+    </div>
+
+    <!-- BEYOND -->
+    <div class="exp-item">
+        <div class="exp-header">
+            <span>.NET Analyst Developer</span>
+            <span class="exp-company">BEYOND Soluções</span>
+        </div>
+        <div class="exp-meta">
+            <span>São Paulo</span>
+            <span>2019-07 — 2019-12</span>
+        </div>
+        <p class="exp-desc">Development and maintenance of Banco Safra Digital Account platform.</p>
+        <ul class="bullets">
+            <li>Developed new features and maintained the customer portal.</li>
+            <li>Worked on digital account opening workflows and authenticated areas.</li>
+        </ul>
+        <div class="tech-tags">
+            <strong>Tech:</strong> <span>C#</span><span>.NET</span><span>ASP.NET MVC</span>
+        </div>
+    </div>
+
+    <!-- Resource IT 1 -->
+    <div class="exp-item">
+        <div class="exp-header">
+            <span>IT Business Analyst</span>
+            <span class="exp-company">Resource IT Solutions</span>
+        </div>
+        <div class="exp-meta">
+            <span>São Paulo</span>
+            <span>2018-04 — 2019-07</span>
+        </div>
+        <p class="exp-desc">Business analyst and software developer for Tokio Marine insurance web platform.</p>
+        <ul class="bullets">
+            <li>Worked directly with Product Owners to gather business requirements.</li>
+            <li>Implemented Azure Functions, applied Domain-Driven Design (DDD), and worked within Scrum frameworks.</li>
+        </ul>
+        <div class="tech-tags">
+            <strong>Tech:</strong> <span>ASP.NET MVC 5</span><span>C#</span><span>JavaScript</span><span>TypeScript</span><span>Angular</span><span>SignalR</span><span>Azure Functions</span><span>Redis</span><span>Web API</span><span>DDD</span>
+        </div>
+    </div>
+
+    <!-- Encodec 2 -->
+    <div class="exp-item">
+        <div class="exp-header">
+            <span>Configura Developer</span>
+            <span class="exp-company">Encodec</span>
+        </div>
+        <div class="exp-meta">
+            <span>Remote</span>
+            <span>2017-08 — 2018-04</span>
+        </div>
+        <p class="exp-desc">Customization of CET Designer for Allsteel, working with international teams to develop configurable furniture products.</p>
+        <div class="tech-tags">
+            <strong>Tech:</strong> <span>Configura CET</span>
+        </div>
+    </div>
+
+    <!-- Resource IT 2 -->
+    <div class="exp-item">
+        <div class="exp-header">
+            <span>.NET Analyst Developer</span>
+            <span class="exp-company">Resource IT Solutions</span>
+        </div>
+        <div class="exp-meta">
+            <span>São Paulo</span>
+            <span>2013-02 — 2017-08</span>
+        </div>
+        <div class="bullets" style="list-style-type: none; margin-left: 0;">
+            <p style="font-size: 12px; margin-bottom: 3px;"><strong>Qualicorp:</strong> Maintenance of internal/external systems (ASP Classic, Web Forms, C#, JS, SQL Server, Oracle).</p>
+            <p style="font-size: 12px; margin-bottom: 3px;"><strong>Europ Assistance:</strong> Insurance assistance platform using ASP.NET MVC, Web API, SignalR, DDD, Oracle.</p>
+            <p style="font-size: 12px; margin-bottom: 3px;"><strong>Locamérica:</strong> Vehicle auction and sales portal built with ASP.NET MVC, C#, SQL Server, DDD.</p>
+            <p style="font-size: 12px;"><strong>iAudit:</strong> Whistleblowing platform developer using ASP.NET MVC, SQL Server, C#.</p>
+        </div>
+    </div>
+
+    <div class="grid-2">
+        <div>
+            <div class="section-title">Skills & Competencies</div>
+            <div class="skill-category"><strong>Languages:</strong> C#, JavaScript, TypeScript, SQL</div>
+            <div class="skill-category"><strong>Frameworks:</strong> .NET, ASP.NET MVC, Web Forms, Web API, Angular, jQuery</div>
+            <div class="skill-category"><strong>Cloud/DB:</strong> Azure Functions, SQL Server, Oracle, Redis</div>
+            <div class="skill-category"><strong>Architecture:</strong> Domain-Driven Design (DDD), REST APIs</div>
+            <div class="skill-category"><strong>Specialties:</strong> Configura CET, Furniture Industry, Insurance, Banking</div>
+        </div>
+        <div>
+            <div class="section-title">Education</div>
+            <div class="edu-item">
+                <strong>Bachelor's Degree in Computer Science</strong><br>
+                Universidade de Santo Amaro (UNISA) | 2009 — 2012
+            </div>
+
+            <div class="section-title">Languages</div>
+            <div class="lang-list">
+                <span><strong>Portuguese:</strong> Native</span>
+                <span><strong>English:</strong> Intermediate</span>
+                <span><strong>Spanish:</strong> Basic</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
